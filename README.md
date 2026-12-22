@@ -4,6 +4,10 @@
 
 散らかったテキストファイルを、ノートごとに1つのフォルダへまとめます。中身はふつうの txt のままなので、ほかのエディタでも開けます。
 
+![デスクトップに置いたノートのアイコン（数字はページ数）](images/desktop.png)
+
+![開いたノートの画面。下のタブでページを移動できる](images/note.png)
+
 ## ダウンロード
 
 **[最新版をダウンロード](https://github.com/contact-rings-redi/txt-binder-public/releases/latest)**
